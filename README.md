@@ -57,15 +57,15 @@ Mode: research-driven product building for real-world impact
 ---
 
 ## Research Focus
-
-- Machine Learning Systems (MLsys)
+- Generative Models, Flow Matching & Diffusion Models.
+- Multimodal AI & 3D Vision 
+- Machine Learning Systems (MLsys) & Inference Engineering.
 - Optimization and Reinforcement Learning
-- Generative models and diffusion
 - Theoretical Computer Science
 - Statistical Learning Theory
-- Applied mathematics for real-world problems
-- Research-to-product engineering
-- Product Management 
+- Applied & Computational mathematics
+- Research-to-product pipeline engineering
+- Product Engineering & Management 
 
 ---
 
