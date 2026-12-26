@@ -1,101 +1,87 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&text=Brownian%20Labs&fontSize=32&height=170&color=0:0B1220,50:0EA5E9,100:8B5CF6&stroke=7DD3FC&animation=twinkling&fontAlign=50" />
-</div>
-
-<h1 align="center">Mohammed A.Elboghdadi</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
+    <img src="assets/name-light.svg" width="100%" alt="Mohammed A. Elboghdadi">
+  </picture>
+</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=25&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&lines=AI+Researcher;Applied+Mathematician;Deep-Tech+Founder;Systems+Builder" />
+  AI researcher and applied mathematician. Founder of <a href="https://www.linkedin.com/company/brownian-labs">Brownian Labs</a>.<br>
+  I turn mathematical insight into AI systems people can use.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Lab-0F172A?style=for-the-badge&labelColor=0F172A&color=7DD3FC" />
-  <img src="https://img.shields.io/badge/Math-Research-0F172A?style=for-the-badge&labelColor=0F172A&color=A78BFA" />
-  <img src="https://img.shields.io/badge/ML-Systems-0F172A?style=for-the-badge&labelColor=0F172A&color=34D399" />
-  <img src="https://img.shields.io/badge/DeepTech-Products-0F172A?style=for-the-badge&labelColor=0F172A&color=F59E0B" />
+  <a href="https://mohammed-ayman-2023.github.io/">Portfolio</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammed-ayman-8a1772228/">LinkedIn</a> &nbsp;&nbsp;
+  <a href="mailto:s-mohammed.elboghdadi@zewailcity.edu.eg">Email</a>
 </p>
 
-<pre align="center" style="background:#0B1120; color:#E2E8F0; border:1px solid #334155; border-radius:16px; padding:18px; font-family:'JetBrains Mono', monospace; font-size:13px; line-height:1.75; white-space:pre-wrap;">
-[Brownian Labs]
-Mission: turn mathematical insight into deployable AI systems.
-Focus: ML systems • optimization • diffusion • applied science
-Mode: research-driven product building for real-world impact
-</pre>
+<img src="assets/day-in-the-lab.svg" width="100%" alt="Animated cutaway of a lab over one day. A researcher makes coffee at 07:10, reads at 09:30, derives flow-matching equations on a whiteboard at 13:00, starts a training run at 18:20, and sleeps at 02:40 while the loss curve converges. A cat wanders the ground floor.">
+
+<p align="center"><sub>One day in the lab takes one minute here. The cat's path is a random walk.</sub></p>
+
+## Selected work
 
 <p align="center">
-  <a href="https://github.com/Mohammed-Ayman-2023">
-    <img src="https://img.shields.io/badge/GitHub-@Mohammed--Ayman--2023-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="mailto:s-mohammed.elboghdadi@zewailcity.edu.eg">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohammed-ayman-8a1772228/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
+  <a href="https://github.com/Mohammed-Ayman-2023/coupling-network-can-follow"><img src="assets/card-coupling.svg" width="49%" alt="The Coupling a Network Can Follow: which noise should become which image, so a model can sample in a few steps"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/simplex-bases-as-certificates"><img src="assets/card-simplex.svg" width="49%" alt="Simplex Bases as Certificates: a linear-programming solver that returns a proof you can check with every answer"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/Flame-in-FreeFall-NASA-Space-Apps"><img src="assets/card-flame.svg" width="49%" alt="Flame in Freefall: NASA's microgravity fire experiments, turned into fire-safety guidance"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/Transactra"><img src="assets/card-transactra.svg" width="49%" alt="Transactra: a simulated bank whose database keeps every transfer balanced"></a>
 </p>
+
+## Push the particle
+
+Brownian motion is what you see when something is pushed around by many small, random hits. Be one of them: choose a direction, then press **Create** on the page that opens. You move the particle one step and the noise moves it three more.
+
+<img src="assets/walk.svg" width="100%" alt="A shared random walk on a grid, moved by visitors to this profile">
 
 <p align="center">
-  I build AI systems at the intersection of <b>mathematics</b>, <b>machine learning</b>, and <b>deep technology</b>.
-  <br>
-  My work sits between <b>research</b>, <b>systems design</b>, and <b>product thinking</b>.
+  <a href="https://github.com/Mohammed-Ayman-2023/Mohammed-Ayman-2023/issues/new?title=walk%3A%20left&body=Press%20Create%20to%20push%20the%20particle%20left."><img src="assets/walk-left.svg" width="22%" alt="Push left"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/Mohammed-Ayman-2023/issues/new?title=walk%3A%20up&body=Press%20Create%20to%20push%20the%20particle%20up."><img src="assets/walk-up.svg" width="22%" alt="Push up"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/Mohammed-Ayman-2023/issues/new?title=walk%3A%20down&body=Press%20Create%20to%20push%20the%20particle%20down."><img src="assets/walk-down.svg" width="22%" alt="Push down"></a>
+  <a href="https://github.com/Mohammed-Ayman-2023/Mohammed-Ayman-2023/issues/new?title=walk%3A%20right&body=Press%20Create%20to%20push%20the%20particle%20right."><img src="assets/walk-right.svg" width="22%" alt="Push right"></a>
 </p>
 
-<p align="center">
-  Brownian Labs is my vision for a research-first AI lab: building rigorous tools, meaningful systems, and scalable technology from theory into practice.
-</p>
+<details>
+<summary><b>Why is there a ring?</b></summary>
+<br>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/JAX-FF9A00?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-</div>
+After $n$ purely random steps, the root-mean-square distance from the start is $\sqrt{n}$. The dashed ring marks that distance. If visitors keep choosing the same direction, the particle drifts past it; if they disagree, it stays close to what chance predicts, until the walls get in the way.
 
----
+</details>
 
-## Research Focus
-- Generative Models, Flow Matching & Diffusion Models.
-- Multimodal AI & 3D Vision 
-- Machine Learning Systems (MLsys) & Inference Engineering.
-- Optimization and Reinforcement Learning
-- Theoretical Computer Science
-- Statistical Learning Theory
-- Applied & Computational mathematics
-- Research-to-product pipeline engineering
-- Product Engineering & Management 
+## More about the work
 
----
+<details>
+<summary><b>Research interests</b></summary>
+<br>
 
-## What I Build
+- Generative models: flow matching and diffusion
+- Multimodal AI and 3D vision
+- Machine learning systems and inference engineering
+- Optimization and reinforcement learning
+- Statistical learning theory and theoretical computer science
+- Applied and computational mathematics
+- Taking research into products
 
-I work across the full stack of AI research and product development:
-- theory and modeling
-- experimentation and simulation
-- systems design and deployment
-- product-oriented engineering
+</details>
 
-The goal is to turn rigorous ideas into tools that are measurable, useful, and scalable.
+<details>
+<summary><b>Tools I use</b></summary>
+<br>
 
-## Technical Stack
+| | |
+|---|---|
+| Research | Python, PyTorch, JAX, NumPy, SciPy, Pandas, MATLAB |
+| Systems | C++, Java, SQL, PostgreSQL |
+| Products | React, NestJS, Git |
 
-Python • PyTorch • JAX • NumPy • Pandas • SciPy • MATLAB • C++ • Java • SQL • React • NestJS • PostgreSQL • Git • GitHub
+</details>
 
----
+<details>
+<summary><b>Brownian Labs</b></summary>
+<br>
 
-## GitHub Snapshot
+Brownian Labs is my vision for a research-first AI lab: rigorous tools and scalable technology, carried from theory into practice. Its focus is ML systems, optimization, diffusion and applied science.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mohammed-Ayman-2023&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed-Ayman-2023&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<p align="center">
-  <em>“Building deep technology from insight into systems that matter.”</em>
-</p>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mohammed-Ayman-2023&label=Profile+Views&color=7DD3FC" />
-</div>
+</details>
